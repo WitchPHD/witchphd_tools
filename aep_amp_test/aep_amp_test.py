@@ -22,7 +22,7 @@ print ('With insufficient history, AEP uses {:} as the usage amount.\n'.format(d
 for i in range(12):
     use_history.append(default)
 
-months = int(input('\nPlease enter the number of months you wish to simulate:'))
+months = int(input('\nPlease enter the number of months you wish to simulate: '))
 
 for month in range(months):
     payment = default + random.randrange(-40, 60, 1)
