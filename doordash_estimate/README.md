@@ -2,7 +2,7 @@
 Basically I want to estimate how much money to send the host of a group DoorDash order when they don't send receipts. Estimated based off of the total cost of your food.
 
 # Conclusion
-This math is neat but mostly extraneous. A simple rule of multiplying the price of your food by 1.3 seems to be accurate enough.
+This math is neat but mostly extraneous. A simple rule of multiplying the price of your food by 1.3 seems to be accurate for if they have DashPass... and you can add a dollar or two if they don't.
 
 # What to do
 1. Run the program ( either on your own python terminal, or here: https://www.online-python.com/ ). 
