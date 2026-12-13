@@ -1,10 +1,11 @@
-# aep_amp_test
-AEP offers a program called "AMP (Average Monthly Payments)" which charges you an average of your past 12 months of electricity usage rather than what you actually used that month. I wanted to see if it saves or loses you money over time. This program uses randomness to simulate different usage at different months.
+# doordash_estimate
+Basically I want to estimate how much money to send the host of a group DoorDash order when they don't send receipts. Estimated based off of the total cost of your food.
 
 # Conclusion
-Whether it saves or causes you to overspend is pretty much a wash based on what the RNG spits out. Ultimately, it seems to be about the same as just paying your monthly bill, but with less volatility in payments. 
+This math is neat but mostly extraneous. A simple rule of multiplying the price of your food by 1.3 seems to be accurate enough.
 
 # What to do
 1. Run the program ( either on your own python terminal, or here: https://www.online-python.com/ ). 
-2. Input the number of months you want to simulate.
-3. Scroll through the results.
+2. Input the price of your food.
+3. Input the number of people ( note you can enter decimals here: if two people ordered a meal and one person ordered just a side, you can put 2.5 - only makes since if you're NOT the .5 ).
+4. See and compare results.
